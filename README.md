@@ -56,6 +56,6 @@ O **Nyxo** é um aplicativo para Windows que conecta o **Claude Desktop** e o **
 
 <div align="center">
 
-**Feito com 🔴 por 6eeo (xcaf4)**
+**Feito com ❤️ por 6eeo (xcaf4)**
 
 </div>
