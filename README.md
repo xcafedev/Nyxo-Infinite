@@ -5,7 +5,7 @@
 ### Claude Desktop & Codex com IA ilimitada — sem configurar API key
 
 [![Platform](https://img.shields.io/badge/platform-Windows-ff2d2d?style=flat-square)](https://github.com)
-[![Version](https://img.shields.io/badge/version-0.2.2-ff2d2d?style=flat-square)](https://github.com)
+[![Version](https://img.shields.io/badge/version-1.0.1-ff2d2d?style=flat-square)](https://github.com)
 [![License](https://img.shields.io/badge/license-proprietary-333?style=flat-square)](https://github.com)
 
 **by [6eeo (xcaf4)](https://github.com)**
